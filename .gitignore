@@ -1,0 +1,14 @@
+# LibreOffice / Office lock files
+.~lock.*
+~$*.docx
+
+# R / RStudio temporary and session files
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
