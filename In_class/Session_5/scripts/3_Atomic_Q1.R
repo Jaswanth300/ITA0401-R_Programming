@@ -1,0 +1,7 @@
+v_num <- c(TRUE, 2L, 3.5)
+t1 <- typeof(v_num)
+v_mix <- c(v_num, "4")
+t2 <- typeof(v_mix)
+s_val <- sum(as.numeric(v_mix))
+out <- paste(t1, t2, s_val, sep = " | ")
+print(out)
