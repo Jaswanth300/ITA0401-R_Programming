@@ -15,3 +15,6 @@ Thumbs.db
 
 # Large textbook PDF (>100MB GitHub limit)
 R-TEXTBOOK.pdf
+
+# Local GCR works (not pushed to GitHub)
+GCR_WORKS/
