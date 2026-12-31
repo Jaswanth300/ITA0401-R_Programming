@@ -1,6 +1,6 @@
-# ITA0401 – R Programming
+# ITA0401 – Statistics with R Programming
 
-Organized coursework, lab programs, live RStudio screenshots, and assignment submissions for **ITA0401 – R Programming**.
+Organized coursework, RStudio scripts, live output screenshots, and assignment documents for **ITA0401 – Statistics with R Programming**.
 
 - **Student:** Naga Jaswanth (`192424300`)
 - **Template:** `R ASSIGNMENT FORMAT.docx` (SIMATS Engineering format for After-Class assignments)
@@ -9,19 +9,34 @@ Organized coursework, lab programs, live RStudio screenshots, and assignment sub
 
 ```text
 R-Programming/
-├── R ASSIGNMENT FORMAT.docx          # Official SIMATS assignment template (After-Class)
+├── R ASSIGNMENT FORMAT.docx          # Official SIMATS assignment template
 ├── In_class/
-│   ├── Basic_R_16_Questions/         # 16 fundamental R programs, RStudio screenshots, DOCX & PDF
-│   ├── Session_3/                    # Session 3 In-Class (Problem Solving Vectorised Thinking)
-│   └── Session_4/                    # Session 4 In-Class (Hands-on Modelling a Student Record)
+│   ├── Basic_R_16_Questions/         # 16 basic R programs, screenshots, DOCX & PDF
+│   ├── Session_3/                    # Session 3 practice script (math, variables, data types)
+│   ├── Session_4/                    # Matrices, palindrome, leap year, uniform intervals & basics Q&A
+│   ├── Session_5/                    # Functions, Vectors, Atomic & Character Vectors (4 Q&A sheets + PDF)
+│   ├── Session_6/                    # Arrays and ordered factors lab (scripts, screenshots, PDF)
+│   └── Session_7/                    # Data frame construction and structure inspection
 └── After_class/
-    ├── Session_3/                    # Smart Agriculture & Crop Monitoring (TASK 1 & TASK 2)
-    └── Session_4/                    # Session 4 After-Class (TASK 3 & TASK 4)
+    ├── Session_3/                    # Smart Agriculture Framework (TASK 1 & TASK 2)
+    ├── Session_4/                    # Measurement-Safe Prep & Matrix Engine (TASK 3 & TASK 4)
+    ├── Session_5/                    # 3D Observation Array & Integrated Record Layer (TASK 5 & TASK 6)
+    ├── Session_6/                    # S3 Farm/Crop Class & Reusable Function Library (TASK 7 & TASK 8)
+    └── Session_7/                    # Integrated Framework Testing & Refinement
 ```
 
-## Completed Work
+## Completed Sessions
 
-| Category | Session | Topic / Tasks | Files |
+| Category | Session | Topic / Tasks | Main File |
 | :--- | :--- | :--- | :--- |
 | In-Class | Basic R | 16 Basic R Programs (Loops, `apply`, `lapply`, `get`, Fibonacci, Factorial) | `In_class/Basic_R_16_Questions/R_Programming_16_Questions.pdf` |
-| After-Class | Session 3 | Smart Agriculture & Crop Monitoring System (TASK 1 & TASK 2) | `After_class/Session_3/Session3_After_Class_Assignment.pdf` |
+| In-Class | Session 3 | Math, Variables, Data Types Practice | `In_class/Session_3/Session3_Practice.R` |
+| In-Class | Session 4 | Matrices, Control Flow, Random Sampling & R Basics Q&A | `In_class/Session_4/Session4_In_Class.pdf` |
+| In-Class | Session 5 | Functions, Vectors, Atomic Vectors & Character Vectors | `In_class/Session_5/Session5_In_Class.pdf` |
+| In-Class | Session 6 | Creating and Manipulating Arrays and Factors | `In_class/Session_6/Session6_In_Class.pdf` |
+| In-Class | Session 7 | Constructing Data Frames and Inspecting Structure | `In_class/Session_7/Session6_In_Class.pdf` |
+| After-Class | Session 3 | Data Architecture Blueprint & Farm Core Data (TASK 1 & TASK 2) | `After_class/Session_3/Session3_After_Class_Assignment.pdf` |
+| After-Class | Session 4 | Measurement-Safe Prep & Farm-by-Crop Matrix (TASK 3 & TASK 4) | `After_class/Session_4/Session4_After_Class_Assignment.pdf` |
+| After-Class | Session 5 | Multi-Dimensional Array & Integrated Record Layer (TASK 5 & TASK 6) | `After_class/Session_5/Session5_After_Class_Assignment.pdf` |
+| After-Class | Session 6 | S3 Farm/Crop Class & Reusable Function Library (TASK 7 & TASK 8) | `After_class/Session_6/Session6_After_Class_Assignment.pdf` |
+| After-Class | Session 7 | Integrate, Test & Refine Smart Agriculture Framework | `After_class/Session_7/Session6_After_Class_Assignment.pdf` |
