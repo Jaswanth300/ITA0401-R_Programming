@@ -16,13 +16,15 @@ R-Programming/
 │   ├── Session_4/                    # Matrices, palindrome, leap year, uniform intervals & basics Q&A
 │   ├── Session_5/                    # Functions, Vectors, Atomic & Character Vectors (4 Q&A sheets + PDF)
 │   ├── Session_6/                    # Arrays and ordered factors lab (scripts, screenshots, PDF)
-│   └── Session_7/                    # Data frame construction and structure inspection
+│   ├── Session_7/                    # Data frame construction and structure inspection
+│   └── Session_8/                    # Designing simple S3 and S4 classes
 └── After_class/
     ├── Session_3/                    # Smart Agriculture Framework (TASK 1 & TASK 2)
     ├── Session_4/                    # Measurement-Safe Prep & Matrix Engine (TASK 3 & TASK 4)
     ├── Session_5/                    # 3D Observation Array & Integrated Record Layer (TASK 5 & TASK 6)
     ├── Session_6/                    # S3 Farm/Crop Class & Reusable Function Library (TASK 7 & TASK 8)
-    └── Session_7/                    # Integrated Framework Testing & Refinement
+    ├── Session_7/                    # Integrated Framework Testing & Refinement
+    └── Session_8/                    # Scalability & Maintainability Evaluation (TASK 10)
 ```
 
 ## Completed Sessions
@@ -35,8 +37,10 @@ R-Programming/
 | In-Class | Session 5 | Functions, Vectors, Atomic Vectors & Character Vectors | `In_class/Session_5/Session5_In_Class.pdf` |
 | In-Class | Session 6 | Creating and Manipulating Arrays and Factors | `In_class/Session_6/Session6_In_Class.pdf` |
 | In-Class | Session 7 | Constructing Data Frames and Inspecting Structure | `In_class/Session_7/Session6_In_Class.pdf` |
+| In-Class | Session 8 | Designing a Simple Class (S3 & S4) | `In_class/Session_8/Session8_In_Class.pdf` |
 | After-Class | Session 3 | Data Architecture Blueprint & Farm Core Data (TASK 1 & TASK 2) | `After_class/Session_3/Session3_After_Class_Assignment.pdf` |
 | After-Class | Session 4 | Measurement-Safe Prep & Farm-by-Crop Matrix (TASK 3 & TASK 4) | `After_class/Session_4/Session4_After_Class_Assignment.pdf` |
 | After-Class | Session 5 | Multi-Dimensional Array & Integrated Record Layer (TASK 5 & TASK 6) | `After_class/Session_5/Session5_After_Class_Assignment.pdf` |
 | After-Class | Session 6 | S3 Farm/Crop Class & Reusable Function Library (TASK 7 & TASK 8) | `After_class/Session_6/Session6_After_Class_Assignment.pdf` |
 | After-Class | Session 7 | Integrate, Test & Refine Smart Agriculture Framework | `After_class/Session_7/Session6_After_Class_Assignment.pdf` |
+| After-Class | Session 8 | Scalability & Maintainability Evaluation (TASK 10) | `After_class/Session_8/Session8_After_Class_Assignment.pdf` |
