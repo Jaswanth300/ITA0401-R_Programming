@@ -25,7 +25,8 @@ R-Programming/
     ├── Session_6/                    # S3 Farm/Crop Class & Reusable Function Library (TASK 7 & TASK 8)
     ├── Session_7/                    # Integrated Framework Testing & Refinement
     ├── Session_8/                    # Scalability & Maintainability Evaluation (TASK 10)
-    └── Session_9/                    # Defend Final Architecture Under Changed Requirement
+    ├── Session_9/                    # Defend Final Architecture Under Changed Requirement
+    └── Session_10/                   # Library Management System (Risk & Eligibility Engine)
 ```
 
 ## Completed Sessions
@@ -40,6 +41,7 @@ R-Programming/
 | In-Class | Session 7 | Constructing Data Frames and Inspecting Structure | `In_class/Session_7/Session6_In_Class.pdf` |
 | In-Class | Session 8 | Designing a Simple Class (S3 & S4) | `In_class/Session_8/Session8_In_Class.pdf` |
 | In-Class | Session 9 | Function Selection, Result Interpretation & S3/S4/RefClass | `In_class/Session_9/Session9_In_Class.pdf` |
+| In-Class | Session 10 | Capstone Project – Title & Data Representation | `In_class/Session_10/Session10_In_Class.pdf` |
 | After-Class | Session 3 | Data Architecture Blueprint & Farm Core Data (TASK 1 & TASK 2) | `After_class/Session_3/Session3_After_Class_Assignment.pdf` |
 | After-Class | Session 4 | Measurement-Safe Prep & Farm-by-Crop Matrix (TASK 3 & TASK 4) | `After_class/Session_4/Session4_After_Class_Assignment.pdf` |
 | After-Class | Session 5 | Multi-Dimensional Array & Integrated Record Layer (TASK 5 & TASK 6) | `After_class/Session_5/Session5_After_Class_Assignment.pdf` |
@@ -47,3 +49,4 @@ R-Programming/
 | After-Class | Session 7 | Integrate, Test & Refine Smart Agriculture Framework | `After_class/Session_7/Session6_After_Class_Assignment.pdf` |
 | After-Class | Session 8 | Scalability & Maintainability Evaluation (TASK 10) | `After_class/Session_8/Session8_After_Class_Assignment.pdf` |
 | After-Class | Session 9 | Defend Final Architecture Under Changed Requirement | `After_class/Session_9/Session9_After_Class_Assignment.pdf` |
+| After-Class | Session 10 | Library Management System (Risk & Eligibility Engine) | `After_class/Session_10/Session10_After_Class_Assignment.pdf` |
